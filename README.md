@@ -5,7 +5,7 @@
 This project aims to design and develop an autonomous, mobile-drone system equipped with imaging sensors and trained via deep learning. The system is capable of identifying plant diseases at early stages, monitoring crop health, and providing farmers with actionable data to reduce devastating losses. The ultimate objective is to provide a cost-effective, labor-saving, and precise solution utilizing advanced convolutional neural networks and control systems.
 
 ## Team & Affiliation
-* **Authors:** Avinava Chowdhury.
+* **Authors:** Avinava Chowdhury, Paras Agarwal, Dhruv Upadhyay, Krish Rawat
 * **Faculty Supervisor:** Prof Dr. D. K. Ojha (Dept. of Chemical Engineering).
 * **Institution:** Indian Institute of Technology Roorkee.
 * **Course Info:** TMI-102 (Tinkering & Mentoring)
